@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Claude Code local settings (private to each user)
+.claude/settings.local.json
+
+# Per-paper translation artifacts — папки с переводами не коммитятся,
+# чтобы не раздувать репозиторий промежуточными PDF/PNG/markdown.
+# Сама папка translations/ остаётся (через .gitkeep) как маркер.
+translations/*
+!translations/.gitkeep
